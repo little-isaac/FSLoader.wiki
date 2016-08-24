@@ -1,0 +1,1 @@
+This jquery plugin helps you to add full screen loader within in sec in your website with 7 different loader(spinner) and custom image please follow tutorial to use that.
